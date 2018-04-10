@@ -9,9 +9,7 @@ It includes full source code for additional modifications or bootstrapping a new
 
 Funding for this project was provided by the Legal Services Corporation Technology Initiative Grant Program and by the Connecticut Bar Foundation.
 
-![](https://www.ctlawhelp.org/files/images/LSCLogos005.jpg)
-
-![](https://www.ctlawhelp.org/files/images/cbflogo.png)
+![](https://www.ctlawhelp.org/files/images/LSCLogos005.jpg) ![](https://www.ctlawhelp.org/files/images/cbflogo.png)
 
 # Beginning Resources
 
